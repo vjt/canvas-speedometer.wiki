@@ -38,3 +38,9 @@ The second parameter passed to the constructor is an inline JavaScript object th
 * Boolean *glossy*: whether to draw glossiness or not - _default *true*_
 * Boolean *display*: whether to enable the digital display or not - _default *true*_
 * String *theme*: see [[Theming]] for details
+
+h2. Components
+
+!http://sindro.me/t/speedometer/doc/configuration.png!
+
+Have fun! :-)
