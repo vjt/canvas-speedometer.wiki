@@ -1,1 +1,3 @@
-Welcome to the canvas-speedometer wiki!
+h2. Available documentation
+
+* [[Theming]]
