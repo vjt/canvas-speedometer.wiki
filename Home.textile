@@ -10,3 +10,13 @@ h1. Documentation
 
 * [[Configuration]]
 * [[Theming]]
+
+h1. Credits
+
+Original code shared in the public domain by &lt;anonymous&gt; on the 'net
+
+Me ("vjt@openssl.it":http://sindro.me/) did:
+
+* Refactoring, object orientation and firefox quirks workarounds on xcanvas.js
+* Theming support
+* "Documentation":http://wiki.github.com/vjt/canvas-speedometer
