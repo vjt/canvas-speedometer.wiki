@@ -29,22 +29,28 @@ h2. Default theme, name specification
 You can find the default theme into `themes/default.js`, and here follows:
 
 <pre><code>Speedometer.themes.default = {
-  dial       : 'Gray',
-  rim        : 'SlateGray',
-  rimArc     : 'Gainsboro',
-  thresh     : 'LawnGreen',
-  center     : 'Black',
-  nose       : 'SlateGray',
-  hand       : 'Black',
-  handShine  : 'SlateGray',
-  handShineTo: 'Black',
-  ticks      : 'Black',
-  marks      : 'Black',
-  strings    : 'Black',
-  digits     : 'Black',
-  font       : 'Sans-Serif'
+  dial        : 'Gray',
+  rim         : 'SlateGray',
+  rimArc      : 'Gainsboro',
+  thresh      : 'LawnGreen',
+  center      : 'Black',
+  nose        : 'SlateGray',
+  hand        : 'Black',
+  handShine   : 'SlateGray',
+  handShineTo : 'Black',
+  ticks       : 'Black',
+  marks       : 'Black',
+  strings     : 'Black',
+  digits      : 'Black',
+  font        : 'Sans-Serif',
+  globalalpha : '0.45'
 };
 </code></pre>
+
+!http://sindro.me/t/speedometer/doc/theming.png!
+
+h2. Multiple instances
+Now you can superimpose, multiple intances don't forget you can order with css z-index
 
 !http://sindro.me/t/speedometer/doc/theming.png!
 
