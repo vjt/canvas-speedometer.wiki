@@ -52,7 +52,7 @@ You can find the default theme into `themes/default.js`, and here follows:
 h2. Multiple instances
 Now you can superimpose, multiple intances don't forget you can order with css z-index
 
-!http://sindro.me/t/speedometer/doc/theming.png!
+!http://sindro.me/t/speedometer/doc/multiple.png!
 
 h2. Contributing themes
 
